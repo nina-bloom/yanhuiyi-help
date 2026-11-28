@@ -17,11 +17,29 @@
 
 涉及 web 端、客户端和小程序端的操作时，技能会区分各端步骤，并根据会议类型说明权限与限制。
 
+## 安装方式
+
+先安装 Node.js 和 npm，确保终端可以使用 `npx`，然后执行：
+
+```bash
+npx skills add nina-bloom/yanhuiyi-help -g
+```
+
+`-g` 表示安装到用户级目录，供多个项目使用。按照命令行提示选择要安装的技能和目标 AI 助手（例如 Codex）。如果只希望在当前项目中使用，可以在项目目录执行并省略 `-g`：
+
+```bash
+npx skills add nina-bloom/yanhuiyi-help
+```
+
 ## 如何使用
 
 ### 作为 AI 助手技能使用
 
-将 `skills/` 目录作为一个完整的技能目录接入支持 `SKILL.md` 的 AI 助手，保留 `SKILL.md`、`references/` 和 `assets/` 的相对位置。具体加载方式以所用助手的技能接入说明为准。
+安装完成后，可以在 Codex 中显式指定技能：
+
+```text
+请使用 $yanhuiyi-help，告诉我如何在 web 端预定会议。
+```
 
 加载后，可以直接提出研会议使用问题，例如：
 
